@@ -1,5 +1,5 @@
 
-**This wiki documents hands-on networking labs, troubleshooting scenarios, and design decisions from my pfSense-based homelab.**
+# # This wiki documents hands-on networking labs, troubleshooting scenarios, and design decisions from my pfSense-based homelab.
 
 The focus is on:
 - Packet-level validation
