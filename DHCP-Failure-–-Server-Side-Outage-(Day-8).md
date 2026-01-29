@@ -53,7 +53,7 @@ but the DHCP server was not responding.
 ---
 
 ## Root Cause
-The DHCP service was unavailable.
+The DHCP service was unavailable, this was achieved by disabling DHCP service on SECURITY_LAN_NET interface.
 
 When pfSense acts as both the firewall and the DHCP server, DHCP replies
 are generated locally and may bypass firewall filtering. As a result,
