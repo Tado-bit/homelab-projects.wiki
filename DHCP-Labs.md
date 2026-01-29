@@ -1,4 +1,3 @@
-#  DHCP Labs
 
 This section documents DHCP behavior, failure analysis, and
 enterprise-style DHCP design using pfSense and packet capture.
