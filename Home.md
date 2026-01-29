@@ -1,5 +1,7 @@
 
-# Homelab Networking & Troubleshooting Wiki
+This wiki documents hands-on networking labs, troubleshooting scenarios,
+and design decisions from my pfSense based homelab.
+
 
 This wiki documents hands-on networking labs, troubleshooting scenarios,
 and design decisions from my pfSense-based homelab.
