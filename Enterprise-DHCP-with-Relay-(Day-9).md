@@ -1,4 +1,3 @@
-# Enterprise DHCP with Relay (Day 9)
 
 ## Overview
 This lab demonstrates enterprise-style DHCP design by separating
